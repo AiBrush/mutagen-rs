@@ -119,7 +119,7 @@ jobs:
       - name: Run benchmarks
         run: python tests/test_performance.py
       - name: Upload results
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: bench-python-results
           path: benchmarks/performance_results.json
@@ -164,7 +164,7 @@ jobs:
           print(json.dumps(results, indent=2))
           "
       - name: Upload results
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: bench-rust-results
           path: bench_rust_results.json
